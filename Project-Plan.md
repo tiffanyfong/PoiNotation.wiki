@@ -8,4 +8,4 @@
 
 ## Teamwork plan 
 
-*If applicable*
+I will work by myself.
