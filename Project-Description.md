@@ -12,9 +12,13 @@ The domain is creating notation for poi moves. This domain is useful because man
 
 I found a few poi simulators online. These are more on the systems side rather than the language side, and the available moves are limited to what has already been pre-made. Still, they are good at animating individual moves.
 
-[Flower Simulator](http://www.rationalpeople.us/double.html) is a great tool for visualizing a specific move (flower) in 2D.
+[Flower Simulator](http://www.rationalpeople.us/double.html) is a great tool for visualizing a specific move (flower) in 2D. I can't find the source code though.
 
-[VisualSpinner3D](http://www.spinmorepoi.com/theory/) (may not work on Chrome if it blocks iFrames) is the most influential simulator for me because it the most expansive simulator I have found. Also, from looking at the source code, there is a DSL-like representation of poi moves. These "recipes" are designed specifically for this simulator, but I like how they represent poi moves. My implementation will likely be reminiscent of these "recipes", though my goal is to create a language for all simulators (and real people).
+[Poi Compound Circle Patterns](http://stevecj.github.io/html-js-recreations/poi-spinning-simulation.html) has the fewest features and is the most limited in terms of variety of moves.
+
+[2D Poi Simulator](https://rfong.github.io/poi/) is another simulator focusing on flower patterns. 
+
+[VisualSpinner3D](http://www.spinmorepoi.com/theory/) (may not work on Chrome if it blocks iFrames) is the most influential simulator for me because it the most expansive one I have found. Also, from looking at the source code, there is a DSL-like representation of poi moves. These "recipes" are designed specifically for this simulator, but I like how they represent poi moves. My implementation will likely be reminiscent of these "recipes", though my goal is to create a language for all simulators (and real people).
 
 ## Language design
 
