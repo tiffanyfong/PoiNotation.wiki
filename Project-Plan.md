@@ -10,7 +10,14 @@ As for the implementation, I will try to avoid working with simulators for as lo
 
 ## Implementation plan
 
-
+| Week        | Deliverable    |
+| ------------- |-------------| 
+| 10/31	| create list of potential host languages, <br> choose (tentative) essential properties of poi moves, <br> find poi simulators for inspiration | 
+| 11/07	| |
+| 11/14	| |
+| 11/21	| |
+| 11/28	| |
+| 12/05	| |
 
 
 ## Contingency plan
