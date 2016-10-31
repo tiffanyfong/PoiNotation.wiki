@@ -12,7 +12,7 @@ As for the implementation, I will try to avoid working with simulators for as lo
 
 Most of the language work is towards the beginning, whereas incorporating simulators is very much a systems aspect. Even while working on the systems part, I might find something to improve on the language side, so I'm not completely abandoning the language work at the end of the semester.
 
-| Week        | Deliverable    |
+| Week        | Tasks    |
 | ------------- |-------------| 
 | 10/31	| create list of potential host languages, <br> choose (tentative) essential properties of poi moves, <br> find poi simulators for inspiration | 
 | 11/07	| design IR and syntax (try with all potential host languages) |
