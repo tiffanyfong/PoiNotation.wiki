@@ -10,16 +10,20 @@ As for the implementation, I will try to avoid working with simulators for as lo
 
 ## Implementation plan
 
+Most of the language work is towards the beginning, whereas incorporating simulators is very much a systems aspect. Even while working on the systems part, I might find something to improve on the language side, so I'm not completely abandoning the language work at the end of the semester.
+
 | Week        | Deliverable    |
 | ------------- |-------------| 
 | 10/31	| create list of potential host languages, <br> choose (tentative) essential properties of poi moves, <br> find poi simulators for inspiration | 
-| 11/07	| |
-| 11/14	| |
-| 11/21	| |
-| 11/28	| |
-| 12/05	| |
+| 11/07	| design IR and syntax (try with all potential host languages) |
+| 11/14	| choose host language, <br> build parser (if it wasn't clear, I choose external DSL) |
+| 11/21	| get user feedback on language syntax and revise accordingly, <br> if time permits, incorporate DSL with poi simulators |
+| 11/28	| incorporate DSL with more poi simulators |
+| 12/05	| extra time in case of backlog? <br> if the simulator fails, fake something for the demo :D |
 
 
 ## Contingency plan
 
-My language needs to have sufficient information so specific moves can be clearly defined; however, requiring too much detail might be tedious on the user. Finding the perfect balance will be challenging, and choosing the right terminology may be even more difficult because not everyone in the poi community uses the same terms. 
+My language needs to have sufficient information so specific moves can be clearly defined; however, requiring too much detail might be tedious on the user. Finding the perfect balance will be challenging, and choosing the right terminology may be even more difficult because not everyone in the poi community uses the same terms. Thus, I can see myself getting stuck with the language design right at the beginning.
+
+Making my IR work with the simulators is also a challenge. I have to clone and edit the simulator code, figure out how to inject my DSL's information into the scripts, and ensure that there is enough information for the simulators to run properly. Whether it's lack of time or difficulty of the systems, I may not be able to incorporate my DSL with the simulators by the end of the semester. If so, I will want to fake something for the final presentation.
