@@ -31,7 +31,7 @@ Apparently, [VisualSpinner3D](https://github.com/infiniteperplexity/visual-spinn
 
 ## Example Programs
 
-Poi moves are represented by JSONs containing spatial properties. A single poi move spans one circular arm rotation; in other words, it only contains motion for 360 degrees. Poi moves can be concatenated (`~`) or duplicated some number of times (`*`) to create choreographies.
+Poi moves are represented by JSONs containing spatial properties. A single poi move spans one circular arm rotation; in other words, it only contains motion for 360 degrees. Poi moves can be concatenated (`~`) or duplicated some number of times (`*`) to create choreographies. The order of operations is as follows: parentheses, `*`, `~`.
 
 Currently, PoiNotation supports the properties below.
 
