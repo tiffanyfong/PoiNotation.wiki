@@ -10,7 +10,7 @@ Specifically, simulator programmers can benefit from PoiNotation because they ca
 
 Why a language and not a simulator? A language can build complex tricks from simple motions. On the other hand, poi simulators vary greatly and are typically hard-coded to animate specific moves. All simulators have some representation of poi moves, so a language can unify these poi simulators.
 
-In my DSL, I make use of two simulators: [2D Poi Pattern Visualizer](https://rfong.github.io/poi/) and [VisualSpinner3D](https://infiniteperplexity.github.io/visual-spinner-3d/composer.html). The first simulator focuses on common flower patterns, while VisualSpinner3D has many features and can animate a variety of poi moves in 3D.
+In my DSL, I make use of two simulators: [2D Poi Pattern Visualizer](https://rfong.github.io/poi/) and [VisualSpinner3D](http://infiniteperplexity.github.io/visual-spinner-3d/composer.html). The first simulator focuses on common flower patterns, while VisualSpinner3D has many features and can animate a variety of poi moves in 3D.
 
 
 ## Language Design
@@ -55,7 +55,7 @@ Input 2: clockwise extension (default direction is clockwise) followed by 3 coun
 {extended: true, armSpin: ccw, handleSpin: ccw, rotations: 1} * 3
 ```
 
-Output 1.1: JSON input for [VisualSpinner3D](https://infiniteperplexity.github.io/visual-spinner-3d/composer.html) simulator.
+Output 1.1: JSON input for [VisualSpinner3D](http://infiniteperplexity.github.io/visual-spinner-3d/composer.html) simulator.
 ```
 {
   "prop1":{
